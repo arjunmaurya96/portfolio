@@ -95,7 +95,7 @@ export default function Hero({ onOpenProject }) {
             <p className="text-sm text-muted">{categoryLabel[project.category]}</p>
             <h2 className="mt-1 text-xl font-semibold leading-snug">{project.title}</h2>
             <p className="mt-2 text-[15px] text-muted">{project.blurb}</p>
-            <ul className="mt-4 flex flex-wrap gap-1.5">
+            <ul className={`flex flex-wrap gap-1.5 ${project.tech.length ? "mt-4" : ""}`}>
               {project.tech.slice(0, 5).map((t) => (
                 <li key={t} className="chip">{t}</li>
               ))}

@@ -1,4 +1,9 @@
 // All the text on the site lives here. Edit this file to update your portfolio.
+import drifton from "../assets/img/drifton.webp";
+import prettyaura from "../assets/img/prettyaura.webp";
+import cloudgatewayAi from "../assets/img/cloudgateway-ai.webp";
+import pulzgryd from "../assets/img/pulzgryd.webp";
+import omniPulzgryd from "../assets/img/omni-pulzgryd.webp";
 import lms from "../assets/img/lms.webp";
 import electro from "../assets/img/ecommerce.webp";
 import textsmash from "../assets/img/landingpage.webp";
@@ -29,10 +34,76 @@ export const SOCIALS = [
 ];
 
 // Names shown in the "Built for" row on the first screen.
-export const CLIENTS = ["Sequence Cloud Gateway", "SDGM Tech", "NextPing, Dubai", "NT Logix", "TextSmashZone"];
+export const CLIENTS = ["PulzGryd", "Drifton", "Pretty Aura", "Sequence Cloud Gateway", "SDGM Tech", "NextPing, Dubai", "NT Logix", "TextSmashZone"];
 
 // category: "fullstack" or "frontend". Leave github as "" until the repo is public.
 export const PROJECTS = [
+  // tech is left empty where the stack isn't listed yet. Add it and the chips appear.
+  {
+    id: "omni-pulzgryd",
+    title: "PulzGryd Omni Platform",
+    tab: "PulzGryd Omni",
+    category: "fullstack",
+    image: omniPulzgryd,
+    blurb: "AI communications platform for WhatsApp, RCS, SMS, voice and a shared inbox.",
+    desc: "A multi-tenant AI communications platform where businesses run WhatsApp, RCS, SMS and Voice IVR from one place. Teams build automations in a visual flow builder, answer customers from a human inbox, and sign in securely with email OTP or Google.",
+    tech: [],
+    highlights: ["WhatsApp and RCS AI", "Visual flow builder", "Human inbox", "Voice IVR and bulk messaging", "Email OTP and Google sign-in", "Multi-tenant accounts"],
+    github: "",
+    demo: "https://omni.pulzgryd.com/login",
+  },
+  {
+    id: "pulzgryd",
+    title: "PulzGryd Website",
+    tab: "PulzGryd",
+    category: "frontend",
+    image: pulzgryd,
+    blurb: "Product website for a CPaaS, WhatsApp Business API and CRM platform.",
+    desc: "The marketing website for PulzGryd, a CPaaS, WhatsApp Business API and CRM platform for Indian businesses. It explains the product engines, solutions and integrations, and turns visitors into demo bookings.",
+    tech: [],
+    highlights: ["Product and solution pages", "Integrations page", "Pricing page", "Demo booking", "WhatsApp chat button", "Responsive design"],
+    github: "",
+    demo: "https://pulzgryd.com/",
+  },
+  {
+    id: "cloudgateway-ai",
+    title: "Cloud Gateway AI Chatbot Dashboard",
+    tab: "Cloud Gateway AI",
+    category: "fullstack",
+    image: cloudgatewayAi,
+    blurb: "Admin dashboard where a business logs in and manages its AI chatbot.",
+    desc: "A secure admin dashboard for Cloud Gateway's AI chatbot. Business users log in to manage their chatbot, with user accounts stored in MongoDB.",
+    tech: ["MongoDB"],
+    highlights: ["Secure login", "Chatbot management", "User accounts in MongoDB", "Clean admin interface"],
+    github: "",
+    demo: "https://ai.cloudgateway.in/",
+  },
+  {
+    id: "drifton",
+    title: "Drifton E-Commerce Store",
+    tab: "Drifton",
+    category: "fullstack",
+    image: drifton,
+    blurb: "Online store for a natural crystal roll-on brand, with cart and order tracking.",
+    desc: "An e-commerce website for Drifton, a natural crystal roll-on brand. Shoppers browse products, read about the ingredients, add items to the cart, create an account and track their orders, with WhatsApp help on every page.",
+    tech: [],
+    highlights: ["Product shop and cart", "Sign up and log in", "Order tracking", "Ingredients page", "WhatsApp chat support", "Hero banner slider"],
+    github: "",
+    demo: "https://drifton.co.in/",
+  },
+  {
+    id: "prettyaura",
+    title: "Pretty Aura Gift Store",
+    tab: "Pretty Aura",
+    category: "fullstack",
+    image: prettyaura,
+    blurb: "Store for hair accessories, earrings and custom gift hampers.",
+    desc: "An e-commerce website for Pretty Aura, selling hair accessories, earrings and gift hampers. Shoppers can build their own hamper, save items to a wishlist, track orders and pay by cash on delivery.",
+    tech: [],
+    highlights: ["Build your own hamper", "Wishlist and cart", "Order tracking", "Cash on delivery", "Blog", "WhatsApp help"],
+    github: "",
+    demo: "https://prettyaura.in/",
+  },
   {
     id: "lms",
     title: "Learning Management System",

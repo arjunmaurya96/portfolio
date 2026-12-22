@@ -52,12 +52,14 @@ export default function ProjectDrawer({ project, onChange, onClose }) {
             ))}
           </ul>
 
+          {project.tech.length > 0 && <>
           <h3 className="mt-8 font-semibold">Built with</h3>
           <ul className="mt-2 flex flex-wrap gap-1.5">
             {project.tech.map((t) => (
               <li key={t} className="chip">{t}</li>
             ))}
           </ul>
+          </>}
         </div>
       </div>
     </div>

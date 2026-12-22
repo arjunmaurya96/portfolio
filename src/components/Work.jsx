@@ -90,7 +90,7 @@ function TableView({ projects, onOpen }) {
 }
 
 // Twelfths of the row, so the two full stack apps lead and the rest step down.
-const SPANS = ["lg:col-span-6", "lg:col-span-6", "lg:col-span-4", "lg:col-span-4", "lg:col-span-4", "lg:col-span-6", "lg:col-span-6"];
+const SPANS = ["lg:col-span-6", "lg:col-span-6", "lg:col-span-4", "lg:col-span-4", "lg:col-span-4", "lg:col-span-6", "lg:col-span-6", "lg:col-span-4", "lg:col-span-4", "lg:col-span-4", "lg:col-span-6", "lg:col-span-6"];
 
 function GalleryView({ projects, onOpen }) {
   return (
